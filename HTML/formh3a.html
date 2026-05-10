@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+       
+            <legend><b>Bidodata Form</b></legend>
+            <hr>
+            <table border="1">
+                <tr>
+                    <td><label for="name">Name</label></td>
+           <td> <input type="text" id="name" name="name" required placeholder="Enter your Name"></td>            <br><br>
+                </tr>
+
+            <tr>
+                <td><label for="age" >Age:</label></td>
+                <td> <input type="number"   required id="age" name="age" min="5" max="30" ></td>
+            </tr>
+            <tr>
+                <td><label for="sex">Sex:</label></td>
+            <td><input type="radio" name="sex"id="sex" value="Male">Male 
+            <br>
+            <input type="radio" style="margin: right 40px;"name="sex"id="sex" value="Female">Female
+            <br><br></td>
+            </tr>
+            <tr>
+               <td> <label for="address">Address:</label></td>
+            <td><textarea  rows="5" cols="20"name="address" id="address"></textarea>
+            <br><br></td>
+            </tr>
+            <tr>
+               <td> <label for="email">Email:</label></td>
+            <td><input type="email" id="email" name="email" required placeholder="Enter Email"></td>
+            </tr>
+            <tr>
+            <td><label for="db">Date of Birth:</label></td>
+           <td> <input type="date" id="db" name="dob" required ></td>   
+            </tr>
+            <tr>
+            <td><label for="height">Height:</label></td>
+             <td><input type="range" max="150cm">150cm</td>
+            </tr>
+            <tr>
+            <td><label for="tel">Tel:</label></td>
+            <td> <input type="tel" name="tel" id="tel" required placeholder="Enter the tel number"></td>  
+            </tr>
+            <tr>
+            <td><label for="color">My Favorite Color:</label></td>
+            <td><input type="color" name="color" id="color"><td>
+            </tr>
+            <tr>
+            <td><label for="url">Fb/TW/IG</label></td>
+           <td> <input type="url" name="url" id="url" required placeholder="Enter the URL"> </td>
+            </tr>
+            <tr>
+            <td><label for="photo">My Face Photo:</label></td>
+            <td><input type="file" id="photo" name="photo" required ></td>
+            </tr>
+            <tr>
+            <td><label for="university">My University:</label></td>
+            <td><select name="" id="">
+                <option value="Select">Select</option>
+                <option value="Select">VTU</option>
+                <option value="Select">JSS</option>
+                <option value="Select">RV</option>
+                <option value="Select">UVCE</option>
+            </select> </td> 
+            </tr>
+            </table> 
+            <br><br>
+            <button>Submit My Biodata</button>
+            <button>Reset</button>
+    </form>
+</body>
+</html>

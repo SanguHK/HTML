@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Admission Form</h3>
+    <form action="">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="regno">Register No:</label>
+            <input type="number" id="regno" name="regno" required placeholder="Enter the Register Number"> 
+            <label for="studentname" style="margin-left: 50px;">Student Name:</label>
+            <input type="text"id="studentname" name="studentname" required placeholder="Enter the Student Name">
+            <br><br>
+            <label for="fname">Father Name:</label>
+            <input type="text" id="fname" name="fathername" required placeholder="Enter the fathername"> 
+            <label for="email" style="margin-left: 40px;">Email-Id:</label>
+            <input type="email"id="eamil" name="email" required placeholder="Enter the Emailid">
+            <br><br>
+            <label for="mname">Mother Name:</label>
+            <input type="text" id="mname" name="mothername" required placeholder="Enter the mothername"> 
+            <label for="dob" style="margin-left: 30px;">Date of Birth:</label>
+            <input type="date"id="dob" name="dateofbirth" required >
+            <br><br>
+            <label for="ano">Aadhaar Number:</label>
+            <input type="number" id="ano" name="adhaarnumber" minlength="12" maxlength="12" required placeholder="Enter Adhaar number"> 
+            <label for="mno" style="margin-left: 10px;">Mobile Number:</label>
+            <input type="number"id="mno" name="mobileno" required placeholder="Enter the mobile number">
+            <br><br>
+            <label for="gender">Select Gender:</label>
+            <input type="radio" id="gender" name="gender" value="Male">Male
+            <input type="radio" id="gender" name="gender" value="Female">Female
+            <input type="radio" id="gender" name="gender" value="Other">Other
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Educational Qualification</legend>
+            <table border="1">
+                <tr>
+                    <th>Select Board</th>
+                    <th>Total Number</th>
+                    <th>Optain Number</th>
+                    <th>Percentage</th>
+                </tr>
+                <tr>
+                    <td><label for="hschool">High School:</label>
+                    <select name="" id="">
+                        <option value="Select Board">Select Board</option>
+                        </td>
+                    </select>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><label for="intermediate">Intermediate:</label>
+                    <select name="" id="">
+                        <option value="Select Board">Select Board</option>
+                        </td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><label for="graduate">Graduate:</label>
+                    <select name="" id="">
+                        <option value="Select Board">Select Board</option>
+                        </td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>Course Applied</legend>
+            <label for="course">Select course type for course:</label>
+            <select name="" id="">
+                <option value="select course">--Select course--</option>
+            </select>
+            <br>
+          <label for="ugcourse">  <b>  Choose <u>Under Graduate</u> subject here...</b> </label>
+            <input type="radio" id="ugcourse"  name="ugcourse"value="bca"><b> BCA</b>
+            <input type="radio" id="ugcourse"  name="ugcourse"value="ba"><b> BA</b>
+            <input type="radio" id="ugcourse"  name="ugcourse"value="bcom"><b> B.com</b>
+            <input type="radio" id="ugcourse"  name="ugcourse"value="bba"><b> BBA</b>
+            <input type="radio" id="ugcourse"  name="ugcourse"value="llb"><b> LLB</b>
+            <input type="radio" id="ugcourse"  name="ugcourse"value="bsc"><b> B.Sc</b>
+            <br>
+            <label for="pgcourse">  <b>  Choose <u>Post Graduate</u> subject here...</b> </label>
+            <input type="radio" id="pgcourse"  name="pgcourse"value="mca"><b> MCA</b>
+            <input type="radio" id="pgcourse"  name="pgcourse"value="ma"><b> MA</b>
+            <input type="radio" id="pgcourse"  name="pgcourse"value="mcom"><b> M.com</b>
+            <input type="radio" id="pgcourse"  name="pgcourse"value="bba"><b> BBA</b>
+            <input type="radio" id="pgcourse"  name="pgcourse"value="msc"><b> M.Sc</b>
+        </fieldset>
+        <input type="checkbox">I here declare that the given above is true and correct to the best of my knowledge and belief.
+        
+        <br>
+        <button style="align-content: right;">Register</button>
+        <button>Clear</button>
+    </form>
+</body>
+</html>

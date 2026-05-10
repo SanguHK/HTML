@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+          <legend>Login</legend>
+          <label for="username">Username:</label>
+          <input type="text" name="username" required id="username" placeholder="Enter the username">
+          <br><br>
+            <label for="pwd">Password:</label> 
+          <input type="password" name="password"  required="pwd" placeholder="Enter the password">
+          <br><br>
+          <label for="email">Email:</label>
+          <input type="email" name="email" required id="email" placeholder="Enter eamil" >
+          <br><br>
+          <label for="phone">Phone Number:</label>
+          <input type="tel" minlength="10"  maxlength="10" id="phone" placeholder="Enter phone number">
+          <br><br>
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="18" max="30" placeholder="Enter age">
+            <br><br>
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender"id="gender" value="Male" >Male 
+        <input type="radio" name="gender" id="gender" value="Female">Female
+        <br><br>
+        <label for="dob">Date of Birth</label>
+        <input type="datetime-local" name="dob" id="dob" >
+        <br><br>
+        <label for="address">Address:</label>
+        <textarea name="address" id="address" rows="5" cols="20"></textarea>
+        <br><br>
+        <label for="state">Select State:</label>
+        <select name="state" id="state">
+            <option value="">--select state--</option>
+            <option value="Karnataka">Karnataka</option>
+            <option value="Andhra Pradesha">Andhra Pradesha</option>
+            <option value="Goa">Goa</option>
+            <option value="Telanganna">Telanganna</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+             <option value="Kerala">Kerala</option>
+              <option value="Maharashtra">Maharashtra</option>
+             </select>
+              <br><br>
+
+        <label for="">Select skills:</label>
+        <input type="checkbox" value="Java">Java
+        <input type="checkbox" value="Mern">Mern
+        <input type="checkbox" value="Python">Python
+        <input type="checkbox" value="Sql" checked>Sql
+        <br><br>
+        
+        <button>Submit</button>
+          <button>Reset</button> 
+        </fieldset>
+    </form>
+</body>
+</html>

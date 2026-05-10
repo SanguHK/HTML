@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend style="align-items: center;">Application Form</legend>
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname" required placeholder="Enter the firstname"> 
+            <label for="lastname" style="margin-left: 50px;">Last Name:</label>
+            <input type="text"id="lastname" name="lastname" required placeholder="Enter the lastname">
+            <br><br>
+            <label for="dob">Date of Birth:</label>
+            <input type="datetime-local" id="dob" name="dateofbirth" required>
+            <label for="age" style="margin-left: 40px;">Age:</label>
+            <input type="number"  id="age" name="age" min="5" max="30">
+            <br><br>
+            <label for="gender">Gender</label>
+            <select name="" id="">
+                <option value="--Select  Gender--">Select</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+            <label for="email" style="margin-left: 170px;">Email Address:</label>
+            <input type="email" required id="email" name="email">
+            <br><br>
+            <label for="positions">Positions Available:</label>
+            <input type="radio" id="positions" name="positions" value="Junior Developer">Junior Developer
+            <input type="radio" id="positions" name="positions" value="Mid-level Developer">Mid-level Developer
+            <input type="radio" id="positions" name="positions" value="Senior Developer">Senior Developer
+            <br><br>
+            <label for="language">Programming Language:</label>
+            <input type="checkbox" name="language" id="language" value="Java">Java
+            <input type="checkbox" name="language" id="language" value="Javascript">Javascript
+            <input type="checkbox" name="language" id="language" value="Python">Python
+            <br><br>
+            <label for="pwd">Password:</label>
+            <input type="password" required name="password" id="pwd">
+
+            <label for="conform pwd" style="margin-left: 50px;">Conform Password:</label>
+            <input type="password" required name="password" id="conform pwd">
+            <br><br>
+
+            <button>Submit</button>
+            <button>Reset</button>
+
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend><b>Biodata Form</b></legend>
+            <table>
+            <td></td><label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your Name">
+            <br><br>
+            <label for="age" >Age:</label>
+            <input type="number"   required id="age" name="age" min="5" max="30" >
+            <br><br>
+            <label for="sex">Sex:</label>
+            <input type="radio" name="sex"id="sex" value="Male">Male 
+            <br>
+            <input type="radio" style="margin: right 40px;"name="sex"id="sex" value="Female">Female
+            <br><br>
+            <label for="address">Address:</label>
+            <textarea  rows="5" cols="20"name="address" id="address"></textarea>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter Email">
+            <br><br>
+            <label for="db">Date of Birth:</label>
+            <input type="date" id="db" name="dob" required >
+             <br><br>
+             <label for="height">Height:</label>
+             <input type="range" max="150cm">150cm
+             <br><br>
+             <label for="tel">Tel:</label>
+             <input type="tel" name="tel" id="tel" required placeholder="Enter the tel number">
+            <br><br>
+            <label for="color">My Favorite Color:</label>
+            <input type="color" name="color" id="color">
+            <br><br>
+            <label for="url">Fb/TW/IG</label>
+            <input type="url" name="url" id="url" required placeholder="Enter the URL">
+            <br><br>
+            <label for="photo">My Face Photo:</label>
+            <input type="file" id="photo" name="photo" required >
+            <br><br>
+            <label for="university">My University:</label>
+            <select name="" id="">
+                <option value="Select">Select</option>
+                <option value="Select">VTU</option>
+                <option value="Select">JSS</option>
+                <option value="Select">RV</option>
+                <option value="Select">UVCE</option>
+            </select>
+              <br><br>
+              <button>Submit My Biodata</button>
+              <button>Reset</button>
+              </table>
+        </fieldset>
+    </form>
+</body>
+</html>
